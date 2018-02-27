@@ -1,6 +1,6 @@
 Bienvenue sur le wiki de NoteCounterCHF!
 
-# Objectifs principaux
+## Objectifs principaux
 -	Détection des contours et des bords (image complète)
 -	Transformation et alignement sur les axes
 -	Classification
